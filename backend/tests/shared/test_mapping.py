@@ -4,7 +4,7 @@ from pathlib import Path
 import pandas as pd
 from _pytest.monkeypatch import MonkeyPatch
 
-MAPPING_DIR = Path(__file__).resolve().parents[1] / "src" / "mapping"
+MAPPING_DIR = Path(__file__).resolve().parents[2] / "src" / "shared" / "mapping"
 sys.path.insert(0, str(MAPPING_DIR))
 
 import Config as config  # noqa: E402
